@@ -4,5 +4,5 @@ import tailwindcss from '@tailwindcss/vite';
 
 export default defineConfig({
   plugins: [tailwindcss(), react()],
-  base: '/', // for Vercel, always use '/'
+  base: process.env.VITE_BASE_PATH || '/case-bn', // for Vercel, always use '/'
 });
